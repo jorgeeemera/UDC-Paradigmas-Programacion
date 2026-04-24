@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+# OCaml compilation files
+*.cmi
+*.cmo
+*.cmx
+*.o
+*.a
+*.cmxa
+*.cma
+# Executables
+*.out
+nombre
+pi
+e
+# IDEs
+.vscode/
+.idea/
